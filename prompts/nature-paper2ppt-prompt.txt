@@ -1,0 +1,32 @@
+Call nature-paper2ppt. Read the research paper PDF in this workspace and build a finished 3-slide journal club presentation, then export the deck as a PDF file.
+
+Slide structure (extract all specific content from the PDF; do not use any placeholder topic):
+- Slide 1 — Background and motivation
+  · Biological background and why this target/pathway matters
+  · Existing knowledge gap
+  · Core research question of the paper
+  · Reserve a place for a pathway/concept schematic
+- Slide 2 — Methods and main results
+  · Key computational/experimental workflow used in the study
+  · Prioritization or modeling approach
+  · Experimental validation assays
+  · Headline quantitative results, with figures and key metrics from the paper
+  · Reserve a place for a workflow pipeline diagram and a compact results panel
+- Slide 3 — Conclusion and critical discussion
+  · Main conclusion of the study
+  · Critical comments: unproven points, assumptions, evidence boundaries and limitations
+  · Take-home message for the field
+
+Layout and style requirements (match the reference slides):
+1. Top blue header bar carrying the full paper title and DOI
+2. A thin orange dividing line below the header
+3. Centered slide title
+4. Two-level bullet lists, concise academic wording, one core point per bullet
+5. Page number at the bottom right corner
+6. Keep the content logically coherent, compact and well organized; follow Nature-style academic writing from nature-polishing
+7. Derive every claim, number and term strictly from the PDF; mark anything not supported as a placeholder
+
+Additional requirement:
+Generate a separate outline file in English for this presentation. All content, including the outline file and all text on slides, must be in English only.
+
+Deliverable: a completed PPT deck rendered to PDF, 16:9, three pages. Also save the slide markdown source and the standalone English outline file.
